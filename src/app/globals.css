@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 58% 10%;
+    --foreground: 60 20% 96%;
+    --card: 220 56% 14%;
+    --card-foreground: 60 20% 96%;
+    --popover: 220 56% 14%;
+    --popover-foreground: 60 20% 96%;
+    --primary: 76 94% 57%;
+    --primary-foreground: 220 58% 10%;
+    --secondary: 220 46% 20%;
+    --secondary-foreground: 60 20% 96%;
+    --muted: 220 46% 18%;
+    --muted-foreground: 215 22% 70%;
+    --accent: 21 100% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 78% 58%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 218 40% 23%;
+    --input: 218 40% 24%;
+    --ring: 76 94% 57%;
+    --radius: 1rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body {
+    @apply bg-arena-900 text-chalk antialiased overflow-x-hidden;
+    color-scheme: dark;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #070e1c;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1f345e;
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2e477a;
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+  .arena-grid {
+    background-image:
+      linear-gradient(rgba(197, 248, 42, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(197, 248, 42, 0.04) 1px, transparent 1px);
+    background-size: 36px 36px;
+  }
+  .chalk-card {
+    background-color: #f5f6f1;
+    color: #0b162c;
+    border: 1px solid #d9ddd2;
+  }
+  .glow-team-a {
+    box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.5), 0 0 42px -12px rgba(59, 130, 246, 0.45);
+  }
+  .glow-team-b {
+    box-shadow: 0 0 0 1px rgba(255, 107, 26, 0.55), 0 0 42px -12px rgba(255, 107, 26, 0.45);
+  }
+  .glow-volt {
+    box-shadow: 0 0 0 1px rgba(197, 248, 42, 0.5), 0 0 32px -10px rgba(197, 248, 42, 0.4);
+  }
+  .marquee-mask {
+    mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
+  }
+}
